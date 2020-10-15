@@ -2,7 +2,7 @@ Template Gun
 
 
 
-`{
+``{
     "internalName": "ak47",
     "displayName": "AK47",
     "modelName": "mw.ModelAK47",
@@ -87,4 +87,4 @@ Template Gun
      }
  ]
 }
-}`
+}``
