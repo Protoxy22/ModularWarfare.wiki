@@ -13,7 +13,7 @@
 
 >**Wiki Contents**
 
-* [Gun](https://github.com/Protoxy22/ModularWarfare/wiki/Guns)
+* [Gun](https://github.com/Protoxy22/ModularWarfare/wiki/Gun)
 * [Ammo](https://github.com/Protoxy22/ModularWarfare/wiki/Ammo)
 * [Armor](https://github.com/Protoxy22/ModularWarfare/wiki/Armor)
 * [Attachment](https://github.com/Protoxy22/ModularWarfare/wiki/Attachment)
