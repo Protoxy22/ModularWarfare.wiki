@@ -1,1 +1,0 @@
-![](https://studio.arking.fr/img/mw_small.png)
